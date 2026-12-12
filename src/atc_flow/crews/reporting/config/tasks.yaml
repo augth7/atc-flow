@@ -1,0 +1,23 @@
+analysis_task:
+  description: >
+    Call read_run_artifacts once. Summarise: the airspace and traffic, any
+    rejected flight plans and why, every conflict detected in each pass with
+    its severity, the manoeuvre chosen for each and why alternatives were
+    rejected, conflicts still unresolved after the last pass, and the
+    clearance status of every aircraft exactly as given in "clearance".
+    The run finished because: {termination_reason}.
+  expected_output: >
+    A structured factual summary of the run.
+  agent: traffic_analyst
+
+writing_task:
+  description: >
+    Write the Air Traffic Control report in Markdown with these sections:
+    1. Airspace situation, 2. Detected conflicts (table), 3. Proposed
+    resolutions, 4. Final clearance status (table), 5. Remarks. Use only the
+    facts in the analysis. Output raw Markdown without code fences.
+  expected_output: >
+    The complete report in Markdown.
+  agent: report_writer
+  context:
+    - analysis_task

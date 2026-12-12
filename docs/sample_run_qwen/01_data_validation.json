@@ -1,0 +1,14 @@
+{
+  "scenario_name": "multi_conflict",
+  "aircraft_count": 5,
+  "accepted_flight_plans": [
+    "IBE101",
+    "VLG202",
+    "RYR303",
+    "AEA404",
+    "DLH505"
+  ],
+  "rejected_flight_plans": [],
+  "issues": [],
+  "ready_for_surveillance": true
+}

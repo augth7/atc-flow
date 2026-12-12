@@ -1,0 +1,81 @@
+{
+  "iteration": 1,
+  "resolutions": [
+    {
+      "conflict_id": "IBE101-VLG202@180",
+      "status": "resolved",
+      "chosen": {
+        "aircraft_id": "IBE101",
+        "type": "altitude_change",
+        "value": 36000.0
+      },
+      "rejected": [
+        {
+          "maneuver": {
+            "aircraft_id": "IBE101",
+            "type": "altitude_change",
+            "value": 34000.0
+          },
+          "resolves_target": true,
+          "new_conflicts": 0,
+          "remaining_conflicts": 1,
+          "feasible": true,
+          "cost": 1.0,
+          "notes": ""
+        },
+        {
+          "maneuver": {
+            "aircraft_id": "IBE101",
+            "type": "departure_delay",
+            "value": 60.0
+          },
+          "resolves_target": true,
+          "new_conflicts": 0,
+          "remaining_conflicts": 1,
+          "feasible": true,
+          "cost": 1.0,
+          "notes": ""
+        }
+      ],
+      "rationale": "First candidate (36000 ft) accepted and resolves conflict without new conflicts; selected as cheapest valid option."
+    },
+    {
+      "conflict_id": "AEA404-RYR303@480",
+      "status": "resolved",
+      "chosen": {
+        "aircraft_id": "AEA404",
+        "type": "altitude_change",
+        "value": 34000.0
+      },
+      "rejected": [
+        {
+          "maneuver": {
+            "aircraft_id": "AEA404",
+            "type": "altitude_change",
+            "value": 32000.0
+          },
+          "resolves_target": true,
+          "new_conflicts": 0,
+          "remaining_conflicts": 1,
+          "feasible": true,
+          "cost": 1.0,
+          "notes": ""
+        },
+        {
+          "maneuver": {
+            "aircraft_id": "AEA404",
+            "type": "departure_delay",
+            "value": 60.0
+          },
+          "resolves_target": true,
+          "new_conflicts": 0,
+          "remaining_conflicts": 1,
+          "feasible": true,
+          "cost": 1.0,
+          "notes": ""
+        }
+      ],
+      "rationale": "First candidate (34000 ft) accepted and resolves conflict without new conflicts; selected as cheapest valid option."
+    }
+  ]
+}

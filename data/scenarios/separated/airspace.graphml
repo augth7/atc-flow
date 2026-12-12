@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="edge" attr.name="distance_nm" attr.type="double"/>
+<key id="d1" for="node" attr.name="longitude" attr.type="double"/>
+<key id="d0" for="node" attr.name="latitude" attr.type="double"/>
+<graph edgedefault="directed"><node id="NW">
+  <data key="d0">41.6</data>
+  <data key="d1">1.6</data>
+</node>
+<node id="N">
+  <data key="d0">41.6</data>
+  <data key="d1">2.1</data>
+</node>
+<node id="NE">
+  <data key="d0">41.6</data>
+  <data key="d1">2.6</data>
+</node>
+<node id="W">
+  <data key="d0">41.3</data>
+  <data key="d1">1.6</data>
+</node>
+<node id="C">
+  <data key="d0">41.3</data>
+  <data key="d1">2.1</data>
+</node>
+<node id="E">
+  <data key="d0">41.3</data>
+  <data key="d1">2.6</data>
+</node>
+<node id="SW">
+  <data key="d0">41.0</data>
+  <data key="d1">1.6</data>
+</node>
+<node id="S">
+  <data key="d0">41.0</data>
+  <data key="d1">2.1</data>
+</node>
+<node id="SE">
+  <data key="d0">41.0</data>
+  <data key="d1">2.6</data>
+</node>
+<edge source="NW" target="N">
+  <data key="d2">22.45</data>
+</edge>
+<edge source="NW" target="W">
+  <data key="d2">18.01</data>
+</edge>
+<edge source="NW" target="C">
+  <data key="d2">28.82</data>
+</edge>
+<edge source="N" target="NW">
+  <data key="d2">22.45</data>
+</edge>
+<edge source="N" target="NE">
+  <data key="d2">22.45</data>
+</edge>
+<edge source="N" target="C">
+  <data key="d2">18.01</data>
+</edge>
+<edge source="NE" target="N">
+  <data key="d2">22.45</data>
+</edge>
+<edge source="NE" target="E">
+  <data key="d2">18.01</data>
+</edge>
+<edge source="NE" target="C">
+  <data key="d2">28.82</data>
+</edge>
+<edge source="W" target="C">
+  <data key="d2">22.55</data>
+</edge>
+<edge source="W" target="NW">
+  <data key="d2">18.01</data>
+</edge>
+<edge source="W" target="SW">
+  <data key="d2">18.01</data>
+</edge>
+<edge source="C" target="W">
+  <data key="d2">22.55</data>
+</edge>
+<edge source="C" target="E">
+  <data key="d2">22.55</data>
+</edge>
+<edge source="C" target="N">
+  <data key="d2">18.01</data>
+</edge>
+<edge source="C" target="S">
+  <data key="d2">18.01</data>
+</edge>
+<edge source="C" target="NW">
+  <data key="d2">28.82</data>
+</edge>
+<edge source="C" target="SE">
+  <data key="d2">28.9</data>
+</edge>
+<edge source="C" target="NE">
+  <data key="d2">28.82</data>
+</edge>
+<edge source="C" target="SW">
+  <data key="d2">28.9</data>
+</edge>
+<edge source="E" target="C">
+  <data key="d2">22.55</data>
+</edge>
+<edge source="E" target="NE">
+  <data key="d2">18.01</data>
+</edge>
+<edge source="E" target="SE">
+  <data key="d2">18.01</data>
+</edge>
+<edge source="SW" target="S">
+  <data key="d2">22.66</data>
+</edge>
+<edge source="SW" target="W">
+  <data key="d2">18.01</data>
+</edge>
+<edge source="SW" target="C">
+  <data key="d2">28.9</data>
+</edge>
+<edge source="S" target="SW">
+  <data key="d2">22.66</data>
+</edge>
+<edge source="S" target="SE">
+  <data key="d2">22.66</data>
+</edge>
+<edge source="S" target="C">
+  <data key="d2">18.01</data>
+</edge>
+<edge source="SE" target="S">
+  <data key="d2">22.66</data>
+</edge>
+<edge source="SE" target="E">
+  <data key="d2">18.01</data>
+</edge>
+<edge source="SE" target="C">
+  <data key="d2">28.9</data>
+</edge>
+</graph></graphml>

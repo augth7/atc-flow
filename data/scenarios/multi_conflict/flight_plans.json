@@ -1,0 +1,52 @@
+[
+  {
+    "aircraft_id": "IBE101",
+    "route": [
+      "W",
+      "C",
+      "E"
+    ],
+    "departure_time_s": 0,
+    "cruise_altitude_ft": 35000
+  },
+  {
+    "aircraft_id": "VLG202",
+    "route": [
+      "N",
+      "C",
+      "S"
+    ],
+    "departure_time_s": 36,
+    "cruise_altitude_ft": 35000
+  },
+  {
+    "aircraft_id": "RYR303",
+    "route": [
+      "SW",
+      "C",
+      "NE"
+    ],
+    "departure_time_s": 0,
+    "cruise_altitude_ft": 33000
+  },
+  {
+    "aircraft_id": "AEA404",
+    "route": [
+      "SW",
+      "C",
+      "NE"
+    ],
+    "departure_time_s": 60,
+    "cruise_altitude_ft": 33000
+  },
+  {
+    "aircraft_id": "DLH505",
+    "route": [
+      "SE",
+      "S",
+      "SW"
+    ],
+    "departure_time_s": 0,
+    "cruise_altitude_ft": 37000
+  }
+]

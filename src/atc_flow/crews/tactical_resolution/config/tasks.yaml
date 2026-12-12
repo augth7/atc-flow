@@ -1,0 +1,27 @@
+planning_task:
+  description: >
+    Resolution pass {iteration}. The conflicts to resolve, in priority order:
+    {conflicts}
+
+    For each conflict id call generate_maneuvers and shortlist the three
+    cheapest candidates, keeping aircraft_id, type and value exactly as the
+    tool returns them.
+  expected_output: >
+    For each conflict id, an ordered shortlist of up to three candidate
+    manoeuvres.
+  agent: resolution_planner
+
+validation_task:
+  description: >
+    For each conflict, in priority order, call validate_maneuver on the
+    shortlisted candidates until one returns accepted = true. Record the
+    candidates that failed as rejected. If none is accepted the conflict is
+    unresolved. Then call check_combined_plan with all chosen manoeuvres; if
+    conflicts remain, replace the manoeuvre responsible with the next
+    accepted candidate. Use iteration = {iteration}.
+  expected_output: >
+    A ResolutionPlan with one entry per conflict: status, the chosen
+    manoeuvre (or null), the rejected candidates and a one-line rationale.
+  agent: resolution_validator
+  context:
+    - planning_task

@@ -1,0 +1,307 @@
+{
+  "name": "multi_conflict",
+  "waypoints": [
+    {
+      "id": "NW",
+      "latitude": 41.6,
+      "longitude": 1.6
+    },
+    {
+      "id": "N",
+      "latitude": 41.6,
+      "longitude": 2.1
+    },
+    {
+      "id": "NE",
+      "latitude": 41.6,
+      "longitude": 2.6
+    },
+    {
+      "id": "W",
+      "latitude": 41.3,
+      "longitude": 1.6
+    },
+    {
+      "id": "C",
+      "latitude": 41.3,
+      "longitude": 2.1
+    },
+    {
+      "id": "E",
+      "latitude": 41.3,
+      "longitude": 2.6
+    },
+    {
+      "id": "SW",
+      "latitude": 41.0,
+      "longitude": 1.6
+    },
+    {
+      "id": "S",
+      "latitude": 41.0,
+      "longitude": 2.1
+    },
+    {
+      "id": "SE",
+      "latitude": 41.0,
+      "longitude": 2.6
+    }
+  ],
+  "edges": [
+    {
+      "source": "NW",
+      "target": "N",
+      "distance_nm": 22.45
+    },
+    {
+      "source": "NW",
+      "target": "W",
+      "distance_nm": 18.01
+    },
+    {
+      "source": "NW",
+      "target": "C",
+      "distance_nm": 28.82
+    },
+    {
+      "source": "N",
+      "target": "NW",
+      "distance_nm": 22.45
+    },
+    {
+      "source": "N",
+      "target": "NE",
+      "distance_nm": 22.45
+    },
+    {
+      "source": "N",
+      "target": "C",
+      "distance_nm": 18.01
+    },
+    {
+      "source": "NE",
+      "target": "N",
+      "distance_nm": 22.45
+    },
+    {
+      "source": "NE",
+      "target": "E",
+      "distance_nm": 18.01
+    },
+    {
+      "source": "NE",
+      "target": "C",
+      "distance_nm": 28.82
+    },
+    {
+      "source": "W",
+      "target": "C",
+      "distance_nm": 22.55
+    },
+    {
+      "source": "W",
+      "target": "NW",
+      "distance_nm": 18.01
+    },
+    {
+      "source": "W",
+      "target": "SW",
+      "distance_nm": 18.01
+    },
+    {
+      "source": "C",
+      "target": "W",
+      "distance_nm": 22.55
+    },
+    {
+      "source": "C",
+      "target": "E",
+      "distance_nm": 22.55
+    },
+    {
+      "source": "C",
+      "target": "N",
+      "distance_nm": 18.01
+    },
+    {
+      "source": "C",
+      "target": "S",
+      "distance_nm": 18.01
+    },
+    {
+      "source": "C",
+      "target": "NW",
+      "distance_nm": 28.82
+    },
+    {
+      "source": "C",
+      "target": "SE",
+      "distance_nm": 28.9
+    },
+    {
+      "source": "C",
+      "target": "NE",
+      "distance_nm": 28.82
+    },
+    {
+      "source": "C",
+      "target": "SW",
+      "distance_nm": 28.9
+    },
+    {
+      "source": "E",
+      "target": "C",
+      "distance_nm": 22.55
+    },
+    {
+      "source": "E",
+      "target": "NE",
+      "distance_nm": 18.01
+    },
+    {
+      "source": "E",
+      "target": "SE",
+      "distance_nm": 18.01
+    },
+    {
+      "source": "SW",
+      "target": "S",
+      "distance_nm": 22.66
+    },
+    {
+      "source": "SW",
+      "target": "W",
+      "distance_nm": 18.01
+    },
+    {
+      "source": "SW",
+      "target": "C",
+      "distance_nm": 28.9
+    },
+    {
+      "source": "S",
+      "target": "SW",
+      "distance_nm": 22.66
+    },
+    {
+      "source": "S",
+      "target": "SE",
+      "distance_nm": 22.66
+    },
+    {
+      "source": "S",
+      "target": "C",
+      "distance_nm": 18.01
+    },
+    {
+      "source": "SE",
+      "target": "S",
+      "distance_nm": 22.66
+    },
+    {
+      "source": "SE",
+      "target": "E",
+      "distance_nm": 18.01
+    },
+    {
+      "source": "SE",
+      "target": "C",
+      "distance_nm": 28.9
+    }
+  ],
+  "aircraft": [
+    {
+      "id": "IBE101",
+      "speed_kt": 450.0,
+      "min_speed_kt": 380.0,
+      "max_speed_kt": 490.0,
+      "max_altitude_ft": 41000.0
+    },
+    {
+      "id": "VLG202",
+      "speed_kt": 450.0,
+      "min_speed_kt": 380.0,
+      "max_speed_kt": 480.0,
+      "max_altitude_ft": 39000.0
+    },
+    {
+      "id": "RYR303",
+      "speed_kt": 420.0,
+      "min_speed_kt": 360.0,
+      "max_speed_kt": 450.0,
+      "max_altitude_ft": 37000.0
+    },
+    {
+      "id": "AEA404",
+      "speed_kt": 480.0,
+      "min_speed_kt": 400.0,
+      "max_speed_kt": 510.0,
+      "max_altitude_ft": 41000.0
+    },
+    {
+      "id": "DLH505",
+      "speed_kt": 460.0,
+      "min_speed_kt": 390.0,
+      "max_speed_kt": 500.0,
+      "max_altitude_ft": 41000.0
+    }
+  ],
+  "flight_plans": [
+    {
+      "aircraft_id": "IBE101",
+      "route": [
+        "W",
+        "C",
+        "E"
+      ],
+      "departure_time_s": 0.0,
+      "cruise_altitude_ft": 35000.0,
+      "speed_kt": null
+    },
+    {
+      "aircraft_id": "VLG202",
+      "route": [
+        "N",
+        "C",
+        "S"
+      ],
+      "departure_time_s": 36.0,
+      "cruise_altitude_ft": 35000.0,
+      "speed_kt": null
+    },
+    {
+      "aircraft_id": "RYR303",
+      "route": [
+        "SW",
+        "C",
+        "NE"
+      ],
+      "departure_time_s": 0.0,
+      "cruise_altitude_ft": 33000.0,
+      "speed_kt": null
+    },
+    {
+      "aircraft_id": "AEA404",
+      "route": [
+        "SW",
+        "C",
+        "NE"
+      ],
+      "departure_time_s": 60.0,
+      "cruise_altitude_ft": 33000.0,
+      "speed_kt": null
+    },
+    {
+      "aircraft_id": "DLH505",
+      "route": [
+        "SE",
+        "S",
+        "SW"
+      ],
+      "departure_time_s": 0.0,
+      "cruise_altitude_ft": 37000.0,
+      "speed_kt": null
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "IBE101",
+    "speed_kt": 450,
+    "min_speed_kt": 380,
+    "max_speed_kt": 490,
+    "max_altitude_ft": 41000
+  },
+  {
+    "id": "VLG202",
+    "speed_kt": 450,
+    "min_speed_kt": 380,
+    "max_speed_kt": 480,
+    "max_altitude_ft": 39000
+  },
+  {
+    "id": "RYR303",
+    "speed_kt": 420,
+    "min_speed_kt": 360,
+    "max_speed_kt": 450,
+    "max_altitude_ft": 37000
+  },
+  {
+    "id": "AEA404",
+    "speed_kt": 480,
+    "min_speed_kt": 400,
+    "max_speed_kt": 510,
+    "max_altitude_ft": 41000
+  },
+  {
+    "id": "DLH505",
+    "speed_kt": 460,
+    "min_speed_kt": 390,
+    "max_speed_kt": 500,
+    "max_altitude_ft": 41000
+  }
+]

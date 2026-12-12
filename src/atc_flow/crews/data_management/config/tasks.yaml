@@ -1,0 +1,21 @@
+load_task:
+  description: >
+    Call the load_scenario tool once with scenario_dir="{scenario_dir}".
+    Report the scenario name and the number of waypoints, edges, aircraft and
+    flight plans exactly as the tool returns them.
+  expected_output: >
+    A short inventory of the loaded scenario.
+  agent: data_loader
+
+validate_task:
+  description: >
+    Call the check_consistency tool. Every issue with severity "error" rejects
+    that aircraft's flight plan; warnings are reported but do not reject it.
+    Use only the issues and the accepted list returned by the tool.
+    Set ready_for_surveillance to true if at least two flight plans are accepted.
+  expected_output: >
+    A DataValidationSummary with the accepted and rejected flight plans and
+    every issue found.
+  agent: data_validator
+  context:
+    - load_task

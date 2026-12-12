@@ -1,0 +1,21 @@
+detection_task:
+  description: >
+    This is detection pass {iteration}. Call the detect_conflicts tool once
+    and list every conflict it returns with its id, aircraft, time and
+    distances. If the tool returns zero conflicts, say so explicitly.
+  expected_output: >
+    The list of detected conflicts, or the statement that there are none.
+  agent: conflict_detector
+
+assessment_task:
+  description: >
+    Call the assess_conflicts tool. Return one entry per conflict from the
+    tool, keeping its id, aircraft, time, distances, segments, severity and
+    severity_score unchanged. Set priority (1 = resolve first) and write a
+    one-sentence rationale for each. Do not add or drop conflicts.
+    Use iteration = {iteration}.
+  expected_output: >
+    A ConflictAssessment with every detected conflict, prioritised.
+  agent: conflict_assessor
+  context:
+    - detection_task

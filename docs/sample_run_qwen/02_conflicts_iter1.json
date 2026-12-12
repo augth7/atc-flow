@@ -1,0 +1,45 @@
+{
+  "iteration": 1,
+  "conflicts": [
+    {
+      "id": "IBE101-VLG202@180",
+      "aircraft_1": "IBE101",
+      "aircraft_2": "VLG202",
+      "time_s": 180.24,
+      "horizontal_distance_nm": 0.028,
+      "vertical_distance_ft": 0.0,
+      "segment_1": [
+        "W",
+        "C"
+      ],
+      "segment_2": [
+        "C",
+        "S"
+      ],
+      "severity": "critical",
+      "severity_score": 0.997,
+      "priority": 1,
+      "rationale": "This conflict is prioritized first because it occurs earliest in time (180.24s) and presents a critical risk with near-zero vertical separation and minimal horizontal distance."
+    },
+    {
+      "id": "AEA404-RYR303@480",
+      "aircraft_1": "AEA404",
+      "aircraft_2": "RYR303",
+      "time_s": 480.0,
+      "horizontal_distance_nm": 0.0,
+      "vertical_distance_ft": 0.0,
+      "segment_1": [
+        "C",
+        "NE"
+      ],
+      "segment_2": [
+        "C",
+        "NE"
+      ],
+      "severity": "critical",
+      "severity_score": 1.0,
+      "priority": 2,
+      "rationale": "This conflict is prioritized second because, although it is equally critical with zero separation, it occurs later in time (480.0s) than the first conflict."
+    }
+  ]
+}
